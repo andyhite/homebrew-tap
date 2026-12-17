@@ -1,6 +1,8 @@
+# frozen_string_literal: true
+
 cask "ballast" do
-  version "0.10.1"
-  sha256 "36040e3953cd5340cc8dbc6b3d993cdbc02be04a5fff6628585f6b9fcb2c8633"
+  version "0.10.2"
+  sha256 "7c9e704544919e74cb5cb8f865c66b31166a75b7cad99a91a6303798ef5055ae"
 
   url "https://github.com/andyhite/ballast/releases/download/v#{version}/Ballast.dmg"
   name "Ballast"
@@ -12,6 +14,8 @@ cask "ballast" do
   depends_on macos: :sequoia
 
   app "Ballast.app"
+
+  uninstall quit: "io.github.andyhite.ballast"
 
   zap trash: [
     "~/.config/ballast",
