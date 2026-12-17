@@ -1,6 +1,6 @@
 cask "ballast" do
-  version "0.9.0"
-  sha256 "b6318a096a976cb7c323d6619c118d6fa69068dbfbe005eb06c576f10e51dc92"
+  version "0.9.1"
+  sha256 "d046b9060fae8fbc830359c67563de3b235768ea2b54357f41664df82ffaddbc"
 
   url "https://github.com/andyhite/ballast/releases/download/v#{version}/Ballast.dmg"
   name "Ballast"
