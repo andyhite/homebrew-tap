@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "ballast" do
-  version "0.10.2"
-  sha256 "7c9e704544919e74cb5cb8f865c66b31166a75b7cad99a91a6303798ef5055ae"
+  version "0.11.0"
+  sha256 "dd85e4b756bada50c5df72369726d66639f0ff86151f1d52d0658acb05165dc0"
 
   url "https://github.com/andyhite/ballast/releases/download/v#{version}/Ballast.dmg"
   name "Ballast"
